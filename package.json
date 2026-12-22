@@ -1,0 +1,8 @@
+{
+  "name": "gibberish-diner",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A phone party game: answer ridiculous orders using only the words on your plate.",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=20" }
+}
